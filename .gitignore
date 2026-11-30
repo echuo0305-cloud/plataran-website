@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/
+/public/menu.pdf
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+npm-debug.log*

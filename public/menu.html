@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183135">
+  <meta name="description" content="Explore the full Plataran Indonesia Restaurant menu in Budapest, with Indonesian favourites, sharing dishes and sides.">
+  <title>Our Menu — Plataran Indonesia, Budapest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/menu-page.css">
+  <script src="/menu-page.js" defer></script>
+</head>
+<body class="menu-page-body">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="announcement"><span>INDONESIAN HOSPITALITY IN THE HEART OF BUDAPEST</span><a href="/#visit">Find us <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Plataran Indonesia home">
+      <img class="brand-image" src="/brand-logo.png" alt="Plataran Indonesia">
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="/#story">Our story</a><a class="menu-nav-current" href="/menu" aria-current="page">The menu</a><a href="/#visit">Visit us</a>
+      <a class="nav-book" href="/#reserve">Reserve a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-page-intro">
+      <div class="section-wrap">
+        <a class="menu-back-link" href="/">← Back to the restaurant</a>
+        <div class="menu-hero-layout">
+          <div class="menu-hero-copy">
+            <p class="eyebrow"><span class="gold-line"></span> A TASTE OF INDONESIA</p>
+            <h1>Gather around.<br><em>Stay for the flavours.</em></h1>
+            <p>From the first little bite to the last sweet spoonful, discover Indonesian favourites made for sharing and savoured at your own pace.</p>
+            <a class="button button-gold" href="#full-menu-content">Explore the menu <span aria-hidden="true">↓</span></a>
+            <div class="menu-hero-note"><span id="menu-item-total">28</span> dishes <i aria-hidden="true">·</i> <span id="menu-category-total">9</span> ways to explore</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="full-menu-section" aria-label="Full restaurant menu">
+      <div class="section-wrap">
+        <div class="menu-explorer">
+          <div class="menu-explorer-heading">
+            <p class="eyebrow"><span class="gold-line"></span> FIND YOUR FAVOURITE</p>
+            <h2>A menu to <em>make your own.</em></h2>
+          </div>
+          <label class="menu-search">
+            <span class="menu-search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search dishes</span>
+            <input id="menu-search" type="search" placeholder="Search dishes or ingredients…" autocomplete="off">
+            <kbd aria-hidden="true">⌕</kbd>
+          </label>
+        </div>
+        <nav class="full-menu-nav" id="full-menu-nav" aria-label="Filter menu by category"><span>Loading menu sections…</span></nav>
+        <p class="menu-result-count" id="menu-result-count" aria-live="polite">A moment while we set the table…</p>
+        <div class="full-menu-grid" id="full-menu-content" aria-live="polite"><p class="menu-page-loading">A moment while we set the table…</p></div>
+        <p class="menu-empty-state" id="menu-empty-state" hidden>No dishes found. Try another search or category.</p>
+        <div class="full-menu-bottom">
+          <p>All prices are in HUF. Our menu and prices may change with the season.</p>
+          <a class="button button-gold" href="/#reserve">Reserve a table <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="/"><img class="brand-image" src="/brand-logo.png" alt="Plataran Indonesia"></a>
+    <p>A little taste of Indonesia, served with heart.</p>
+    <div><a href="/menu">Menu</a><a href="/#reserve">Reservations</a><a href="/admin">Staff</a></div>
+    <small>© <span id="year"></span> Plataran Indonesia Restaurant · Budapest</small>
+  </footer>
+  <button class="scroll-top" type="button" aria-label="Back to top">↑</button>
+  <script src="/site-interactions.js" defer></script>
+</body>
+</html>
