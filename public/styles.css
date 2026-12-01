@@ -10,6 +10,7 @@
   --muted: #77786f;
   --line: #e5dfd1;
   --display: "Bodoni Moda", Georgia, serif;
+  --script: "Allura", cursive;
   --body: "Nunito Sans", "Trebuchet MS", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -42,7 +43,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: var(--display); font-weight: 500; letter-spacing: -.035em; }
 .hero h1 { margin: 0 0 22px; color: #fffdf8; font-size: clamp(48px, 5.5vw, 72px); line-height: 1.04; }
-h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
+h1 em, h2 em { color: var(--gold-light); font: 400 1.14em/.8 var(--script); letter-spacing: 0; }
 .hero-copy { max-width: 395px; margin: 0 0 31px; color: #e8eadf; font-size: 13px; line-height: 1.9; }
 .hero-actions { display: flex; align-items: center; gap: 28px; }
 .button { min-height: 47px; padding: 0 21px; display: inline-flex; justify-content: center; align-items: center; gap: 18px; border: 1px solid transparent; border-radius: 999px; cursor: pointer; font-size: 10px; font-weight: 700; letter-spacing: .05em; transition: background .2s, color .2s, border .2s, transform .2s, box-shadow .2s; }
