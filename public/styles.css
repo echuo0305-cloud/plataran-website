@@ -31,29 +31,29 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .nav-book { color: var(--gold-light); border-bottom: 1px solid var(--gold); padding: 9px 0; }
 .nav-book span, .text-link span, .underlined-link span { margin-left: 9px; }
 .menu-toggle { display: none; }
-.hero { position: relative; min-height: min(690px, 76vw); min-height: clamp(520px, 61vw, 700px); color: var(--forest-deep); background: var(--paper); overflow: hidden; }
+.hero { position: relative; min-height: min(690px, 76vw); min-height: clamp(520px, 61vw, 700px); color: #fffdf8; background: var(--forest-deep); overflow: hidden; }
 .hero::after { content: ""; position: absolute; right: 0; bottom: 0; width: 42%; height: 88px; opacity: .16; background-image: radial-gradient(circle at 12px 12px, transparent 8px, #9b743e 9px, transparent 10px), radial-gradient(circle at 12px 12px, #9b743e 2px, transparent 3px); background-size: 24px 24px; pointer-events: none; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { left: 50%; background: url("/hero-indonesian-dish.png") center 52% / cover; transform: scale(1.015); animation: settle 1.2s ease-out both; }
-.hero-shade { left: 50%; background: linear-gradient(90deg, rgba(24,49,53,.04), rgba(24,49,53,.16)), linear-gradient(0deg, rgba(7,22,18,.18), transparent 55%); }
-.hero-content { position: relative; z-index: 1; width: 50%; min-height: 520px; padding: clamp(93px, 12vw, 150px) 7% 118px 12.2%; animation: rise .75s .1s both; }
-.eyebrow { margin: 0 0 22px; color: #92764b; font-size: 9px; font-weight: 700; letter-spacing: .2em; }
+.hero-image { background: url("/hero-indonesian-dish.png") center 52% / cover; transform: scale(1.015); animation: settle 1.2s ease-out both; }
+.hero-shade { background: linear-gradient(90deg, rgba(7,25,22,.82) 0%, rgba(7,25,22,.58) 38%, rgba(7,25,22,.12) 72%), linear-gradient(0deg, rgba(7,22,18,.38), transparent 55%); }
+.hero-content { position: relative; z-index: 1; width: min(660px, 68%); min-height: 520px; padding: clamp(93px, 12vw, 150px) 0 118px 12.2%; animation: rise .75s .1s both; }
+.eyebrow { margin: 0 0 22px; color: var(--gold-light); font-size: 9px; font-weight: 700; letter-spacing: .2em; }
 .gold-line { display: inline-block; vertical-align: middle; width: 27px; height: 1px; margin-right: 10px; background: var(--gold); }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: var(--display); font-weight: 500; letter-spacing: -.035em; }
-.hero h1 { margin: 0 0 22px; color: var(--forest-deep); font-size: clamp(48px, 5.5vw, 72px); line-height: 1.04; }
-h1 em, h2 em { color: #a66f46; font-weight: 500; }
-.hero-copy { max-width: 395px; margin: 0 0 31px; color: #566158; font-size: 13px; line-height: 1.9; }
+.hero h1 { margin: 0 0 22px; color: #fffdf8; font-size: clamp(48px, 5.5vw, 72px); line-height: 1.04; }
+h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
+.hero-copy { max-width: 395px; margin: 0 0 31px; color: #e8eadf; font-size: 13px; line-height: 1.9; }
 .hero-actions { display: flex; align-items: center; gap: 28px; }
 .button { min-height: 47px; padding: 0 21px; display: inline-flex; justify-content: center; align-items: center; gap: 18px; border: 1px solid transparent; border-radius: 999px; cursor: pointer; font-size: 10px; font-weight: 700; letter-spacing: .05em; transition: background .2s, color .2s, border .2s, transform .2s, box-shadow .2s; }
 .button:hover { transform: translateY(-2px); }
 .button-gold { color: var(--forest-deep); background: var(--gold-light); }
 .button-gold:hover { background: #edd9ac; box-shadow: 0 9px 24px rgba(200,166,103,.25); }
-.text-link { color: var(--forest-deep); font-size: 10px; letter-spacing: .05em; }
+.text-link { color: #fffdf8; font-size: 10px; letter-spacing: .05em; }
 .hero-note { display: none; }
 .hero-note b { font-weight: 500; }
 .note-star { color: var(--gold-light); font: 26px var(--body); }
-.hero-index { position: absolute; bottom: 30px; left: 6.2%; color: #6c755f; font-size: 8px; letter-spacing: .2em; }
+.hero-index { position: absolute; bottom: 30px; left: 6.2%; color: #e0dfd4; font-size: 8px; letter-spacing: .2em; }
 .hero-index span { color: var(--gold-light); padding: 0 7px; }
 .section-wrap { width: min(1100px, 87.6%); margin: 0 auto; }
 .welcome { min-height: 583px; padding: 112px 0 104px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 9%; position: relative; }
