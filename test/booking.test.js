@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { openDatabase } from "../src/database.js";
+import { menu } from "../src/menu.js";
 import {
   BookingError, checkAvailability, configureTables, createReservation, listReservations, reservationMenuNames, updateReservationStatus
 } from "../src/booking.js";
@@ -72,10 +73,22 @@ test("table capacity cannot be reduced below an upcoming confirmed reservation",
 test("multiple optional menu preferences are retained with the request", t => {
   const db = fixture(t);
   configureTables(db, [{ id: null, seats: 2 }]);
-  createReservation(db, booking(futureTuesday(), { menuItems: ["meat-lovers", "sate-ayam", "gado-gado", "cendol"] }));
-  assert.deepEqual(listReservations(db)[0].menu_items, ["meat-lovers", "sate-ayam", "gado-gado", "cendol"]);
+  createReservation(db, booking(futureTuesday(), { menuItems: ["nasi-kuning", "sate-ayam", "gado-gado", "cendol"] }));
+  assert.deepEqual(listReservations(db)[0].menu_items, ["nasi-kuning", "sate-ayam", "gado-gado", "cendol"]);
 });
 
 test("retired menu items stay readable on existing reservations", () => {
-  assert.deepEqual(reservationMenuNames(["klappertaart", "sate-ayam"]), ["Klappertaart", "Sate Ayam"]);
+  assert.deepEqual(
+    reservationMenuNames(["klappertaart", "meat-lovers", "nasi-tumpeng", "bakwan-surabaya", "asinan-betawi", "sate-ayam"]),
+    ["Klappertaart", "Meat Lovers", "Nasi Tumpeng", "Bakwan Surabaya", "Asinan Betawi", "Sate Ayam"]
+  );
+});
+
+test("the menu reflects the requested dishes and categories", () => {
+  const namesIn = category => menu.filter(item => item.category === category).map(item => item.name);
+  assert.deepEqual(namesIn("Finger bites"), ["Veggies"]);
+  assert.deepEqual(namesIn("Signatures"), ["Nasi Kuning", "Nasi Rames Padang", "Nasi Rames Manado"]);
+  assert.deepEqual(namesIn("Salad"), ["Gado Gado", "Ketoprak"]);
+  assert.deepEqual(namesIn("Desserts"), ["Cendol", "Ketan Hitam", "Dadar Gulung"]);
+  assert.equal(menu.length, 28);
 });

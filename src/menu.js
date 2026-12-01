@@ -1,6 +1,5 @@
 export const menu = [
   { id: "veggies", name: "Veggies", category: "Finger bites", price: 4999, detail: "Tempe mendoan, bakwan sayur and lumpia, three pieces each." },
-  { id: "meat-lovers", name: "Meat Lovers", category: "Finger bites", price: 5995, detail: "Sate ayam, sate maranggi and sate lilit, two pieces each." },
   { id: "soto-betawi", name: "Soto Betawi", category: "Soups", price: 4999, detail: "Indonesian soup with a rich, creamy broth, tender beef and aromatic spices." },
   { id: "sup-buntut", name: "Sup Buntut", category: "Soups", price: 5499, detail: "A rich and flavorful Indonesian oxtail soup with vegetables and aromatic spices." },
   { id: "tongseng-kambing", name: "Tongseng Kambing", category: "Soups", price: 5499, detail: "Savory Indonesian lamb stew, rich with spices and tender meat." },
@@ -9,15 +8,14 @@ export const menu = [
   { id: "sate-ayam", name: "Sate Ayam", category: "Satay", price: 2499, detail: "Three skewers of marinated chicken, grilled and served with peanut sauce." },
   { id: "sate-padang", name: "Sate Padang", category: "Satay", price: 2899, detail: "Three skewers of grilled meat with yellow kuah satay or kuah kacang sauce." },
   { id: "sate-kambing", name: "Sate Kambing", category: "Satay", price: 3499, detail: "Three skewers of grilled, marinated goat meat." },
-  { id: "nasi-tumpeng", name: "Nasi Tumpeng", category: "Signatures", price: 6999, detail: "Yellow rice with golden fried chicken, perkedel, urap, sambal goreng telur and sambal goreng tahu." },
-  { id: "bakwan-surabaya", name: "Bakwan Surabaya", category: "Signatures", price: 4499, detail: "Fried dumplings with meat filling, served with tofu, noodles and meatballs in a soup broth." },
+  { id: "nasi-kuning", name: "Nasi Kuning", category: "Signatures", price: 6999, detail: "Fragrant Indonesian turmeric rice served with traditional sides." },
   { id: "nasi-rames-padang", name: "Nasi Rames Padang", category: "Signatures", price: 5499, detail: "Jasmine rice with chicken rendang, telor cabe hijau, lalapan and chicken satay." },
+  { id: "nasi-rames-manado", name: "Nasi Rames Manado", category: "Signatures", price: 5499, detail: "A Manado-style rice plate with a selection of Indonesian sides." },
   { id: "iga-bakar-jimbaran", name: "Iga Bakar Jimbaran", category: "Grilled", price: 6499, detail: "Grilled ribs with jasmine rice, lalapan and sambal." },
   { id: "ayam-bakar-taliwang", name: "Ayam Bakar Taliwang", category: "Grilled", price: 5499, detail: "Spiced grilled chicken with jasmine rice, fried tofu and sayur asem." },
   { id: "ikan-bakar", name: "Ikan Bakar (Grilled Fish)", category: "Grilled", price: 6499, detail: "Grilled fish with jasmine rice, fried tofu and sayur asem." },
   { id: "gado-gado", name: "Gado Gado", category: "Salad", price: 3999, detail: "Vegetable salad with rich peanut sauce." },
   { id: "ketoprak", name: "Ketoprak", category: "Salad", price: 4699, detail: "Java's iconic dish of tofu, vegetables, rice vermicelli and peanut sauce." },
-  { id: "asinan-betawi", name: "Asinan Betawi", category: "Salad", price: 3999, detail: "A tangy mix of vegetables with special dressings." },
   { id: "fried-rice", name: "Fried Rice", category: "Side dishes", price: 1499, detail: "" },
   { id: "jasmine-rice", name: "Jasmine Rice", category: "Side dishes", price: 990, detail: "" },
   { id: "fried-noodles", name: "Fried Noodles", category: "Side dishes", price: 1749, detail: "" },
@@ -26,5 +24,7 @@ export const menu = [
   { id: "sambal", name: "Sambal", category: "Side dishes", price: 499, detail: "Indonesian chili paste." },
   { id: "saus-kacang", name: "Saus Kacang", category: "Side dishes", price: 699, detail: "Peanut sauce." },
   { id: "acar-manado", name: "Acar Manado", category: "Side dishes", price: 699, detail: "Pickled vegetables in spicy vinegar marinade." },
-  { id: "cendol", name: "Cendol", category: "Desserts", price: 1100, detail: "Chilled pandan jelly with coconut milk, palm sugar and shaved ice." }
+  { id: "cendol", name: "Cendol", category: "Desserts", price: 1100, detail: "Chilled pandan jelly with coconut milk, palm sugar and shaved ice." },
+  { id: "ketan-hitam", name: "Ketan Hitam", category: "Desserts", price: 1100, detail: "Black glutinous rice pudding with coconut milk." },
+  { id: "dadar-gulung", name: "Dadar Gulung", category: "Desserts", price: 1100, detail: "Pandan crepes filled with sweet coconut." }
 ];

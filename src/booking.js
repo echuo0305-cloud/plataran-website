@@ -9,7 +9,13 @@ export class BookingError extends Error {
 }
 
 const timePattern = /^(?:1[2-9]|20|21):(00|30)$/;
-const legacyMenuNames = new Map([["klappertaart", "Klappertaart"]]);
+const legacyMenuNames = new Map([
+  ["klappertaart", "Klappertaart"],
+  ["meat-lovers", "Meat Lovers"],
+  ["nasi-tumpeng", "Nasi Tumpeng"],
+  ["bakwan-surabaya", "Bakwan Surabaya"],
+  ["asinan-betawi", "Asinan Betawi"]
+]);
 
 function budapestNow(now = new Date()) {
   const parts = new Intl.DateTimeFormat("en-CA", {
